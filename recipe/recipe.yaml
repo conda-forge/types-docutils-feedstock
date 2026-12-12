@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.23.0.20261122"
+  version: "0.23.1.20261212"
 
 package:
   name: types-docutils
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-docutils/types_docutils-${{ version }}.tar.gz
-  sha256: 70d756960fe059596fabc144b696ef9da89a7ac4468399bb84eab5bc81fb026a
+  sha256: fe4419dd46dd6887ee2c4e9f2aee4fcfb50c02a90dafc5aa0e8ba3dcfa0d183f
 
 build:
   number: 0
